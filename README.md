@@ -337,7 +337,7 @@ Azure-SQL-Healthcare-Data-Engineering
 ## 👤 Author
 
 **Edidiong Akpan**
-Graduate Research Assistant · Data Engineer · Machine Learning Researcher
+· Data Engineer · Machine Learning Researcher
 
 [GitHub](https://github.com/Eddysultan) · [LinkedIn](https://www.linkedin.com/in/edidiong-akpan-ea/)
 
