@@ -1,0 +1,4 @@
+admission_type,admission_count,average_length_of_stay_days
+ELECTIVE,8,11.67
+EMERGENCY,119,9.23
+URGENT,2,6.26

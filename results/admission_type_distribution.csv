@@ -1,0 +1,4 @@
+admission_type,admission_count,admission_percentage
+EMERGENCY,119,92.25
+ELECTIVE,8,6.2
+URGENT,2,1.55
